@@ -1,66 +1,54 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2E22,50:14B8A6,100:A3E635&height=240&section=header&text=NANDA%20RIDHO%20ALFA%20ROBY&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Student%20Developer%20%7C%20Flutter%20Developer%20%7C%20UI%2FUX%20Enthusiast&descAlignY=56&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1405,100:b8860b&height=260&section=header&text=NANDA%20RIDHO%20ALFA%20ROBY&fontSize=42&fontColor=f5c542&animation=fadeIn&fontAlignY=35&desc=INVICTUS%20ANIMO%20%E2%80%A2%20VICTOR%20IN%20FATO&descAlignY=55&descSize=16&descColor=ffffff"/>
 
-### Student Developer · Flutter Developer · UI/UX Enthusiast · Tech Builder
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=F5C542&center=true&vCenter=true&width=760&lines=Junior+Full-Stack+Developer;Next.js+%2B+React+%2B+TypeScript;Flutter+%26+UI%2FUX+Builder;I+Build+Real+Products%2C+Not+Just+Code" alt="Typing SVG" />
+</a>
 
-**Indonesia** · Software Development · Flutter & Dart · Web Development · UI/UX Design
+<br/>
 
-<br>
+<img src="https://komarev.com/ghpvc/?username=nandaridhoalfaroby&label=PROFILE+VIEWS&color=b8860b&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/nandaridhoalfaroby?label=Followers&style=for-the-badge&color=000000&logo=github" />
+<img src="https://img.shields.io/github/stars/nandaridhoalfaroby?label=Total+Stars&style=for-the-badge&color=f5c542&logoColor=black" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-0F2E22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nandaridhoalfaroby)
-[![Flutter](https://img.shields.io/badge/Flutter-14B8A6?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-0F766E?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
-[![Next.js](https://img.shields.io/badge/Next.js-0F2E22?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![【entity-Figma¦canonical_name=Figma】](https://img.shields.io/badge/Figma-0F2E22?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
+<br/><br/>
 
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=nandaridhoalfaroby&label=PROFILE%20VIEWS&color=0F2E22&style=flat-square)
-![Followers](https://img.shields.io/github/followers/nandaridhoalfaroby?label=Followers&style=flat-square&color=14B8A6)
-![Stars](https://img.shields.io/github/stars/nandaridhoalfaroby?label=Total%20Stars&style=flat-square&color=A3E635)
+<a href="https://github.com/nandaridhoalfaroby"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=f5c542"/></a>
+<a href="https://www.linkedin.com/in/nanda-ridho-alfa-roby-5a1061338"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:nandaridhoalfaroby@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://latihan-nextjs-91jc.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-b8860b?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👑 About Me
 
-<div align="center">
+> **Learn → Build → Ship → Improve → Repeat.**
 
-**Hi, I'm Nanda Ridho Alfa Roby — a student developer who loves turning ideas into real products.**
-
-</div>
-
-<br>
-
-I'm a student developer from **Indonesia** with a strong interest in mobile development, web development, and UI/UX design. I don't just learn technology — I build with it.
-
-My focus right now is building **useful, clean, and user-friendly applications** — from finance tools that help people manage money, to agricultural catalogs that help local businesses go digital.
+Student developer from **Indonesia** building real, usable products for schools, UMKM, and event organizers. Bukan demo sekali jadi — semua project di bawah bisa dibuka, dipakai, dan di-deploy.
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### What I Do
-- 📱 Build Flutter applications
-- 🌐 Build modern web apps with Next.js
-- 🎨 Design clean UI/UX in Figma
-- 💰 Build finance & productivity tools
-- 🌾 Explore agricultural technology
-- 🚀 Build a real developer portfolio
+### ⚔️ What I Build
+- 🌐 **Web Apps** — Next.js, React, TypeScript, Supabase
+- 📱 **Mobile Apps** — Flutter & Dart, Material 3
+- 🎨 **UI/UX** — 【entity-Figma¦canonical_name=Figma】, clean & colorful interfaces
+- 🏪 **UMKM Catalogs** — fast, mobile-friendly, siap jualan
+- 🏫 **School Systems** — ekskul, kantin, pinjam lab
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### What I Believe
-> **Learn → Build → Improve → Share → Repeat.**
-
-Every project is a chance to:
-- Learn something new
-- Solve a real problem
-- Build something better than before
+### 🎯 Currently Focused On
+- 🚀 Shipping production Next.js apps on Vercel
+- 🗄️ Supabase Auth, Database & Server Actions
+- 💰 Finance tools & investing dashboards
+- 🇬🇧 English for global remote work
+- 🇨🇳 Mandarin Chinese
 
 </td>
 </tr>
@@ -68,57 +56,18 @@ Every project is a chance to:
 
 ---
 
-## 🎯 Currently Focused On
-
-| Area | Focus |
-| :--- | :---- |
-| 📱 Mobile | Building Flutter applications |
-| 🌐 Web | Next.js, React, Tailwind CSS |
-| 💰 Finance | Income tracking & finance tools |
-| 🌾 Agriculture | Agricultural product catalog |
-| 🎨 Design | Modern, clean, professional UI/UX |
-| 🧠 Engineering | Software architecture & database |
-| 🗄 Database | MySQL, data & storage fundamentals |
-| 🌐 Workflow | Git & GitHub, clean commit, deployment |
-| 🇬🇧 Language | Improving English |
-| 🇨🇳 Language | Learning Mandarin Chinese |
-
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Mobile Development
-<img src="https://skillicons.dev/icons?i=flutter,dart,android,androidstudio" />
+**Frontend & Web**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&theme=dark" />
 
-### Web Development
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,tailwind,vercel" />
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,android,androidstudio&theme=dark" />
 
-### Programming & Database
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
-
-### Design & Tools
-<img src="https://skillicons.dev/icons?i=figma,ai,ps" />
-
-</div>
-
----
-
-## 📊 Skills & Progress
-
-<div align="center">
-
-| Skill | Level | Progress |
-| :---- | :---- | :------- |
-| Flutter | Advanced | `███████████████░░░` 75% |
-| Dart | Advanced | `██████████████░░░░` 70% |
-| Git & GitHub | Intermediate | `█████████████░░░░░` 65% |
-| UI/UX Design | Intermediate | `████████████░░░░░░` 60% |
-| Next.js / React | Intermediate | `███████████░░░░░░░` 55% |
-| English | Intermediate | `███████████░░░░░░░` 55% |
-| Database (MySQL) | Intermediate | `██████████░░░░░░░░` 50% |
-| Mandarin | Beginner | `██████░░░░░░░░░░░░` 30% |
+**Backend, Database & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql,php,python,git,github,vercel,vscode,figma&theme=dark" />
 
 </div>
 
@@ -126,131 +75,111 @@ Every project is a chance to:
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎪 EventKu
+**Event discovery & booking platform**
+Catalog, detail, booking form, favorites, order management with Supabase.
+
+`Next.js` `TypeScript` `Supabase` `Tailwind`
+
+[![Live](https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white)](https://eventku-phi.vercel.app/event)
+[![Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏫 EkskulKu
+**School extracurricular registration**
+Catalog, search & filter, quota handling, member management, cancel registration.
+
+`Next.js` `TypeScript` `Server Actions` `Vercel`
+
+[![Live](https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/nandaridhoalfaroby)
+[![Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍜 KantinKu
+**School canteen ordering platform**
+Menu catalog, cart, favorites, order history, search & filter.
+
+`Next.js` `TypeScript` `Tailwind` `localStorage`
+
+[![Live](https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/nandaridhoalfaroby)
+[![Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 PinjamLab
+**Room & lab borrowing system**
+Booking calendar, admin panel, receipt/struk, 3-mode theme, anti double-booking.
+
+`Next.js` `Supabase` `TypeScript` `Vercel`
+
+[![Live](https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/nandaridhoalfaroby)
+[![Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌾 TaniMart Katalog
+**Agricultural product catalog app**
+Product management, search, favorites, cart, Material 3 UI.
 
-**Flutter-based agricultural product catalog**
-
-Product Management · Search · Favorites · Cart · Material 3 UI
-
-**Tech Stack**
 `Flutter` `Dart` `Material 3` `UI/UX`
 
-[![View Project](https://img.shields.io/badge/View_Project-0F2E22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+[![Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby)
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 Nanda Income
+**Personal income tracking app**
+Income tracking, charts, local storage, clean financial dashboard.
+
+`Flutter` `Dart` `Charts` `Local Storage`
+
+[![Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 💰 Nanda Income — Total Penghasilan
+## 📊 GitHub Stats
 
-**Personal income & financial tracking application**
+<div align="center">
 
-Income Tracking · Charts · Local Storage · Financial Overview · Clean Dashboard
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=nandaridhoalfaroby&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=f5c542&icon_color=f5c542&text_color=ffffff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandaridhoalfaroby&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=f5c542&text_color=ffffff" />
 
-**Tech Stack**
-`Flutter` `Dart` `Charts` `Local Storage` `UI/UX`
+<br/>
 
-[![View Project](https://img.shields.io/badge/View_Project-14B8A6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+<img src="https://streak-stats.demolab.com?user=nandaridhoalfaroby&theme=tokyonight&hide_border=true&background=0d0d0d&ring=f5c542&fire=f5c542&currStreakLabel=f5c542" />
 
----
+<br/><br/>
 
-### 📊 Finance App
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nandaridhoalfaroby&theme=tokyo-night&hide_border=true&bg_color=0d0d0d&color=f5c542&line=b8860b&point=ffffff" />
 
-**Personal finance dashboard**
+<br/>
 
-Financial Tracking · Data Visualization · Dashboard UI · Budget Overview
-
-**Tech Stack**
-`Flutter` `Dart` `Data Visualization` `UI/UX`
-
-[![View Project](https://img.shields.io/badge/View_Project-0F766E?style=for-the-badge&logo=【entity-github¦canonical_name=GitHub】&logoColor=white)](https://github.com/)
-
----
-
-### 🏫 EkskulKu — School Extracurricular Platform
-
-**Next.js school extracurricular registration platform**
-
-Extracurricular Catalog · Search & Filter · Registration · Member Management · Cookie Session · Cancel Registration
-
-**Tech Stack**
-`Next.js` `TypeScript` `Tailwind CSS` `Server Actions` `Vercel`
-
-[![View Project](https://img.shields.io/badge/View_Project-A3E635?style=for-the-badge&logo=github&logoColor=0F2E22)](https://github.com/)
-
----
-
-### 🍜 KantinKu — School Canteen Catalog
-
-**Next.js school canteen ordering platform**
-
-Menu Catalog · Cart · Favorites · Order History · Search & Filter
-
-**Tech Stack**
-`Next.js` `TypeScript` `Tailwind CSS` `Vercel`
-
-[![View Project](https://img.shields.io/badge/View_Project-0F2E22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
----
-
-### 🎪 EventKu — Event Booking Platform
-
-**Next.js event discovery & booking platform**
-
-Event Catalog · Event Detail · Booking Form · Favorites · Order Management
-
-**Tech Stack**
-`Next.js` `TypeScript` `Tailwind CSS` `Vercel`
-
-[![View Project](https://img.shields.io/badge/View_Project-14B8A6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+<img src="https://github-profile-trophy.vercel.app/?username=nandaridhoalfaroby&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" />
 
 </div>
 
 ---
 
-## 📚 What I Like to Work On
-
-<div align="center">
-
-| Area | Focus |
-| :--: | :---- |
-| 📱 **Mobile** | Flutter & Dart |
-| 🎨 **Design** | UI/UX & Visual Design |
-| 💰 **Finance** | Personal Finance Applications |
-| 🌾 **Agriculture** | Agricultural Technology |
-| 🧠 **Programming** | Software Development |
-| 🌐 **Web** | Frontend Development |
-| 🗄 **Database** | Data & Storage Fundamentals |
-| 🚀 **Projects** | Building & Experimenting |
-
-</div>
-
----
-
-## 🎓 My Developer Journey
-
-<div align="center">
+## 🧭 Developer Journey
 
 ```text
-  🎓 STUDENT
-      │
-      ▼
-  📚 LEARN PROGRAMMING
-      │
-      ▼
-  🧪 BUILD PROJECTS
-      │
-      ▼
-  📱 BUILD REAL APPLICATIONS
-      │
-      ▼
-  ⚙️  LEARN SOFTWARE ENGINEERING
-      │
-      ▼
-  💡 SOLVE REAL PROBLEMS
-      │
-      ▼
-  🚀 CREATE PRODUCTS
-      │
-      ▼
-  🌎 BUILD SOMETHING MEANINGFUL
+🎓 STUDENT ──▶ 📚 LEARN ──▶ 🧪 BUILD ──▶ 🚀 SHIP TO VERCEL ──▶ 💡 SOLVE REAL PROBLEMS ──▶ 👑 BUILD PRODUCTS PEOPLE USE
