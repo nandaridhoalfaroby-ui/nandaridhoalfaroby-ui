@@ -201,10 +201,10 @@ Booking calendar, admin panel, receipt/struk, 3-mode theme, anti double-booking.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Dicoding-Memulai_Pemrograman_dengan_C-2D3E50?style=for-the-badge&logo=dicoding&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dicoding-Memulai_Pemrograman_dengan_C-2D3E50?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/IBM-AI_Literacy-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/IDX-Sekolah_Pasar_Modal-E31837?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dicoding-Fundamental_Deep_Learning-2D3E50?style=for-the-badge&logo=dicoding&logoColor=white"/>
+<img src="https://img.shields.io/badge/IDX-Sekolah_Pasar_Modal-E31837?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Dicoding-Fundamental_Deep_Learning-2D3E50?style=for-the-badge"/>
 
 </div>
 
@@ -214,20 +214,21 @@ Booking calendar, admin panel, receipt/struk, 3-mode theme, anti double-booking.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=nandaridhoalfaroby-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=f5c542&icon_color=f5c542&text_color=ffffff" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandaridhoalfaroby-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=f5c542&text_color=ffffff" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nandaridhoalfaroby-ui&theme=tokyonight" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=nandaridhoalfaroby-ui&theme=tokyonight&hide_border=true&background=0d0d0d&ring=f5c542&fire=f5c542&currStreakLabel=f5c542" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nandaridhoalfaroby-ui&theme=tokyonight" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nandaridhoalfaroby-ui&theme=tokyonight" />
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nandaridhoalfaroby-ui&theme=tokyonight" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nandaridhoalfaroby-ui&theme=tokyonight&utcOffset=7" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nandaridhoalfaroby-ui&theme=tokyo-night&hide_border=true&bg_color=0d0d0d&color=f5c542&line=b8860b&point=ffffff" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=nandaridhoalfaroby-ui&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" />
+<img src="https://streak-stats.demolab.com?user=nandaridhoalfaroby-ui&theme=tokyonight&hide_border=true&background=0d0d0d&ring=f5c542&fire=f5c542&currStreakLabel=f5c542" />
 
 </div>
 
@@ -251,9 +252,9 @@ Booking calendar, admin panel, receipt/struk, 3-mode theme, anti double-booking.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🇮🇩_Bahasa_Indonesia-Native-b8860b?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🇬🇧_English-Intermediate-0A66C2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🇨🇳_Mandarin-Learning-DE2910?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Bahasa_Indonesia-Native-b8860b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/English-Intermediate-0A66C2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Mandarin-Learning-DE2910?style=for-the-badge"/>
 
 </div>
 
