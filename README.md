@@ -250,13 +250,31 @@ Booking calendar, admin panel, receipt/struk, 3-mode theme, anti double-booking.
 
 ## 🌐 Languages
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Bahasa_Indonesia-Native-b8860b?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/English-Intermediate-0A66C2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Mandarin-Learning-DE2910?style=for-the-badge"/>
-
-</div>
+<table align="center">
+<tr>
+<td align="center" width="220">
+<img width="140" src="https://commons.wikimedia.org/wiki/Special:FilePath/Animated-Flag-Indonesia.gif" alt="Indonesia Flag"/>
+<br/><br/>
+<b>Bahasa Indonesia</b>
+<br/>
+<img src="https://img.shields.io/badge/NATIVE-b8860b?style=for-the-badge"/>
+</td>
+<td align="center" width="220">
+<img width="140" src="https://commons.wikimedia.org/wiki/Special:FilePath/Animated_flag_of_the_United_Kingdom.gif" alt="United Kingdom Flag"/>
+<br/><br/>
+<b>English</b>
+<br/>
+<img src="https://img.shields.io/badge/INTERMEDIATE-0A66C2?style=for-the-badge"/>
+</td>
+<td align="center" width="220">
+<img width="140" src="https://commons.wikimedia.org/wiki/Special:FilePath/Animated-Flag-China.gif" alt="China Flag"/>
+<br/><br/>
+<b>Mandarin</b>
+<br/>
+<img src="https://img.shields.io/badge/LEARNING-DE2910?style=for-the-badge"/>
+</td>
+</tr>
+</table>
 
 ---
 
