@@ -6,11 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=F5C542&center=true&vCenter=true&width=760&lines=Full-Stack+Web+%26+AI+Builder;Next.js+%2B+React+%2B+TypeScript;Invoice+%26+SME+Tools+That+Ship;Open+to+Freelance+%26+Remote+Work;I+Build+Real+Products%2C+Not+Just+Code" alt="Typing SVG" />
 </a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=nandaridhoalfaroby-ui&label=PROFILE+VIEWS&color=b8860b&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/nandaridhoalfaroby-ui?label=Followers&style=for-the-badge&color=000000&logo=github" />
-
 <br/><br/>
 
 <a href="https://github.com/nandaridhoalfaroby-ui"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=f5c542"/></a>
@@ -59,6 +54,82 @@ Student developer from **Indonesia** building real, usable products for schools,
 
 ---
 
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 InvoiceKu Global
+<img width="100%" src="./assets/invoiceku.png" alt="InvoiceKu Global Screenshot"/>
+
+**Multi-currency invoicing for freelancers & SMEs**
+
+7 countries, 7 currencies (IDR, USD, JPY, SGD, MYR, GBP, AUD), automatic tax per country (PPN, GST, VAT), partial payments, reports, full ID/EN interface.
+
+`Next.js` `TypeScript` `Tailwind` `Vercel`
+
+<a href="https://github.com/nandaridhoalfaroby-ui?tab=repositories"><img src="https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🍜 CanteenKu
+<img width="100%" src="./assets/kantinku.png" alt="CanteenKu Screenshot"/>
+
+**School canteen ordering, ID/EN + IDR/USD**
+
+Menu catalog, cart, promo codes, favorites, order history, structured receipts.
+
+`Next.js` `TypeScript` `Tailwind` `localStorage`
+
+<a href="https://kantin-ku-eosin.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/nandaridhoalfaroby-ui?tab=repositories"><img src="https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎪 EventKu
+<img width="100%" src="./assets/eventku.png" alt="EventKu Screenshot"/>
+
+**Event discovery & booking platform**
+
+Catalog, detail, booking form, favorites, order management with Supabase.
+
+`Next.js` `TypeScript` `Supabase` `Tailwind`
+
+<a href="https://eventku-phi.vercel.app/event"><img src="https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/nandaridhoalfaroby-ui?tab=repositories"><img src="https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 PinjamLab
+<img width="100%" src="./assets/pinjamlab.png" alt="PinjamLab Screenshot"/>
+
+**Room & lab borrowing system**
+
+Booking calendar, admin panel, receipt, 3-mode theme, anti double-booking.
+
+`Next.js` `Supabase` `TypeScript` `Vercel`
+
+<a href="https://pinjam-lab-zwyq.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/nandaridhoalfaroby-ui?tab=repositories"><img src="https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542"/></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**More projects:** 🏫 EkskulKu `Next.js` `Server Actions` &nbsp;•&nbsp; 🌾 TaniMart Katalog `Flutter` `Material 3` &nbsp;•&nbsp; 💰 Nanda Income `Flutter` `Charts`
+
+</div>
+
+---
+
 ## 💼 Services / Hire Me
 
 <div align="center">
@@ -98,84 +169,8 @@ Student developer from **Indonesia** building real, usable products for schools,
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧾 InvoiceKu Global
-<img width="100%" src="./assets/invoiceku.png" alt="InvoiceKu Global Screenshot"/>
-
-**Multi-currency invoicing for freelancers & SMEs**
-
-IDR / USD / JPY / SGD and more, automatic tax per country, partial payments, reports, full ID/EN interface.
-
-`Next.js` `TypeScript` `Tailwind` `Vercel`
-
-[[Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby-ui)
-
-</td>
-<td width="50%" valign="top">
-
-### 🍜 CanteenKu
-<img width="100%" src="./assets/kantinku.png" alt="CanteenKu Screenshot"/>
-
-**School canteen ordering, ID/EN + IDR/USD**
-
-Menu catalog, cart, promo codes, favorites, order history, structured receipts.
-
-`Next.js` `TypeScript` `Tailwind` `localStorage`
-
-[[Live](https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white)](https://kantin-ku-eosin.vercel.app/)
-[[Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby-ui)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎪 EventKu
-<img width="100%" src="./assets/eventku.png" alt="EventKu Screenshot"/>
-
-**Event discovery & booking platform**
-
-Catalog, detail, booking form, favorites, order management with Supabase.
-
-`Next.js` `TypeScript` `Supabase` `Tailwind`
-
-[[Live](https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white)](https://eventku-phi.vercel.app/event)
-[[Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby-ui)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔬 PinjamLab
-<img width="100%" src="./assets/pinjamlab.png" alt="PinjamLab Screenshot"/>
-
-**Room & lab borrowing system**
-
-Booking calendar, admin panel, receipt, 3-mode theme, anti double-booking.
-
-`Next.js` `Supabase` `TypeScript` `Vercel`
-
-[[Live](https://img.shields.io/badge/LIVE_DEMO-b8860b?style=for-the-badge&logo=vercel&logoColor=white)](https://pinjam-lab-zwyq.vercel.app/)
-[[Code](https://img.shields.io/badge/CODE-000000?style=for-the-badge&logo=github&logoColor=f5c542)](https://github.com/nandaridhoalfaroby-ui)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**More projects:** 🏫 EkskulKu `Next.js` `Server Actions` &nbsp;•&nbsp; 🌾 TaniMart Katalog `Flutter` `Material 3` &nbsp;•&nbsp; 💰 Nanda Income `Flutter` `Charts`
 
 </div>
 
@@ -186,23 +181,10 @@ Booking calendar, admin panel, receipt, 3-mode theme, anti double-booking.
 | Certification | Issuer |
 | :--- | :--- |
 | 🤖 AI Literacy | IBM SkillsBuild |
-| 🧠 Fundamental Deep Learning | 【entity-Dicoding Indonesia¦canonical_name=Dicoding Indonesia】 |
-| 📊 Machine Learning & Data Science | 【entity-Dicoding Indonesia¦canonical_name=Dicoding Indonesia】 |
-| ☁️ Generative AI on AWS / Azure | 【entity-Dicoding Indonesia¦canonical_name=Dicoding Indonesia】 |
+| 🧠 Fundamental Deep Learning | 【entity-Dicoding Indonesia¦canonical_name=Dicoding】 |
+| 📊 Machine Learning & Data Science | 【entity-Dicoding Indonesia¦canonical_name=Dicoding】 |
+| ☁ Generative AI on AWS / Azure | 【entity-Dicoding Indonesia¦canonical_name=Dicoding】 |
 | 📈 Sekolah Pasar Modal (Capital Market School) | Indonesia Stock Exchange (IDX) |
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nandaridhoalfaroby-ui&theme=tokyo-night&bg_color=0d0d0d&color=f5c542&line=b8860b&point=f5c542&area=true&hide_border=true" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nandaridhoalfaroby-ui&theme=tokyonight" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nandaridhoalfaroby-ui&theme=tokyonight" />
-
-</div>
 
 ---
 
@@ -240,12 +222,3 @@ Booking calendar, admin panel, receipt, 3-mode theme, anti double-booking.
 
 ```text
 🎓 STUDENT ──▶ 📚 LEARN ──▶ 🧪 BUILD ──▶ 🚀 SHIP TO VERCEL ──▶ 💡 SOLVE REAL PROBLEMS ──▶ 👑 BUILD PRODUCTS PEOPLE USE
-```
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:b8860b,50:1a1405,100:000000&height=120&section=footer"/>
-
-**INVICTUS ANIMO • VICTOR IN FATO**
-
-</div>
